@@ -1,0 +1,110 @@
+## User Guides
+
+# Tags
+
+## Custom Tags
+Here you will find a non-exhaustive list of our [tags](https://forge.gemwire.uk/wiki/Tags).
+
+### EntityType:
+- `fossil:livestock`: Mobs that should run away from aggressive dinosaurs
+### Block:
+- `fossil:unbreakable`: Blocks that can't be broken by dinosaurs (e.g. Feeder)
+### Item:
+- `fossil:filter_bones`: Creative tab filter
+- `fossil:filter_dna`: Creative tab filter
+- `fossil:filter_eggs`: Creative tab filter
+- `fossil:filter_meat`: Creative tab filter
+- `fossil:filter_plants`: Creative tab filter
+- `fossil:filter_trees`: Creative tab filter
+- `fossil:filter_unbreakable`: Creative tab filter
+- `fossil:filter_vases`: Creative tab filter
+- `fossil:figurines`: Creative tab filter
+- `fossil:fossil_saplings`: Culture Vat embryo
+- `fossil:dna_insects`: Culture Vat embryo
+- `fossil:dna_limbless`: Culture Vat embryo
+- `fossil:dna_plants`: Culture Vat embryo
+- `fossil:cookable_eggs`: Used as input in the cooked egg recipe
+- `fossil:sifter_inputs`: Used as input in the default sifter recipe
+
+## Forge vs Fabric Tags
+Fabric tags used in the project: `c:eggs`, `c:slime_balls`, `c:glass_blocks`\
+Forge tags used in the project: `forge:eggs`, `forge:slimeballs`, `forge:glass`
+
+# Recipes
+
+## Analyzer Recipe Template
+
+```json
+{
+  "type": "fossil:analyzer",
+  "input": {
+    "item": "namespace:input" //Can also be a tag
+  },
+  "outputs": [
+    {
+      "item": "namespace:result_a",
+      "weight": 50.0
+    },
+    {
+      "item": "namespace:result_b",
+      "weight": 50.0
+    }
+  ]
+}
+```
+## Culture Vat Recipe Template
+
+```json
+{
+  "type": "fossil:culture_vat",
+  "input": {
+    "item": "namespace:input"
+  },
+  "fuel": {
+    "item": "fossil:bio_goo"
+  },
+  "result": "namespace:result",
+  "duration": 6000 //In ticks
+}
+```
+## Sifter Recipe Template
+
+The input can also be added to the `fossil:sifter_inputs` tag for the default outputs
+```json
+{
+  "type": "fossil:sifter",
+  "input": {
+    "tag": "namespace:input"
+  },
+  "outputs": [
+    {
+      "item": "namespace:result_a",
+      "weight": 50.0
+    },
+    {
+      "item": "namespace:result_b",
+      "weight": 50.0
+    }
+  ]
+}
+```
+## Worktable Recipe Template
+
+```json
+{
+  "type": "fossil:worktable",
+  "input": {
+    "item": "namespace:input"
+  },
+  "fuel": {
+    "item": "namespace:fuel"
+  },
+  "result": "namespace:result",
+  "duration": 3000 //In ticks
+}
+```
+
+# Models & Animations
+
+GeckoLib models and animations are mostly client side and can be replaced but beware that the server will expect
+different animation lengths and names and that changing these can lead to issues or crashes.
