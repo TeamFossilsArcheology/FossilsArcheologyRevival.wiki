@@ -7,6 +7,7 @@ Here you will find a non-exhaustive list of our [tags](https://forge.gemwire.uk/
 
 ### EntityType:
 - `fossil:livestock`: Mobs that should run away from aggressive dinosaurs
+- `fossil:mammal`: Mobs that can be implanted with an embryo
 ### Block:
 - `fossil:unbreakable`: Blocks that can't be broken by dinosaurs (e.g. Feeder)
 ### Item:
