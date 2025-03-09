@@ -1,7 +1,4 @@
-## User Guides
-
 # Tags
-
 ## Custom Tags
 Here you will find a non-exhaustive list of our [tags](https://forge.gemwire.uk/wiki/Tags).
 
@@ -109,3 +106,5 @@ The input can also be added to the `fossil:sifter_inputs` tag for the default ou
 
 GeckoLib models and animations are mostly client side and can be replaced but beware that the server will expect
 different animation lengths and names and that changing these can lead to issues or crashes.
+
+
