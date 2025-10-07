@@ -28,6 +28,40 @@ Here you will find a non-exhaustive list of our [tags](https://forge.gemwire.uk/
 Fabric tags used in the project: `c:eggs`, `c:slime_balls`, `c:glass_blocks`\
 Forge tags used in the project: `forge:eggs`, `forge:slimeballs`, `forge:glass`
 
+## Food/Diet values
+Because F&A mobs have different diets unknown food items and entities from other mods cannot be eaten. That's why we've added a system that allows you to register these items via datapacks. 
+First create a `<diet>.json` file (Available are `egg.json`, `fish.json`, `meat.json` and `plant.json`)
+
+```json
+{
+  "items": [
+    {
+      "item": "minecraft:beef" //If this is a foot item the nutrition value * a multiplier will be used. Otherwise a default value is used
+    },
+    {
+      "item": "minecraft:rabbit_foot"
+      "value": 7
+    },
+    {
+      "tag": "c:fish" //All items in this tag will be added
+    }
+  ],
+  "entities": [
+    {
+      "entity": "examplemod:exampleentity" //No value provided so it will be calculated at runtime based on the mobs hitbox size
+    },
+    {
+      "entity": "betteranimalsplus:boar"
+      "value": 30
+    },
+    {
+      "tag": "examplemod:exampletag" //All entities in this tag will be added
+    }
+  ]
+}
+```
+Finally add these files to `data/fossil/food/...` (just like how tags are added to `data/fossil/tags/...`).
+
 # Recipes
 
 ## Analyzer Recipe Template
