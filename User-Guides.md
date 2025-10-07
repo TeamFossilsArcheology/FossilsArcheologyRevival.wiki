@@ -29,7 +29,8 @@ Fabric tags used in the project: `c:eggs`, `c:slime_balls`, `c:glass_blocks`\
 Forge tags used in the project: `forge:eggs`, `forge:slimeballs`, `forge:glass`
 
 ## Food/Diet values
-Because F&A mobs have different diets unknown food items and entities from other mods cannot be eaten. That's why we've added a system that allows you to register these items via datapacks. 
+Because F&A mobs have different diets unknown food items and entities from other mods cannot be eaten. That's why we've added a system that allows you to register these items via datapacks.
+
 First create a `<diet>.json` file (Available are `egg.json`, `fish.json`, `meat.json` and `plant.json`)
 
 ```json
