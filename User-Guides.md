@@ -97,7 +97,8 @@ Finally add these files to `data/fossil/food/...` (just like how tags are added 
     "item": "fossil:bio_goo"
   },
   "result": "namespace:result",
-  "duration": 6000 //In ticks
+  "duration": 6000, //In ticks
+  "fuelDuration": 6000 //In ticks. Can be omitted. Default is 6000
 }
 ```
 ## Sifter Recipe Template
@@ -133,7 +134,8 @@ The input can also be added to the `fossil:sifter_inputs` tag for the default ou
     "item": "namespace:fuel"
   },
   "result": "namespace:result",
-  "duration": 3000 //In ticks
+  "duration": 3000, //In ticks
+  "fuelDuration": 300 //In ticks. Can be omitted. Default is 300
 }
 ```
 
