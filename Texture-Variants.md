@@ -3,7 +3,7 @@ Texture variants give one of our mobs a different set of textures, like the Dodo
 - a **resource pack** with its textures
 
 ## Data pack
-Create the file `data/fossil/variants/<mob>/<variant>.json`.
+Create the file `data/<namespace>/fossil/variants/<entity>/<variant>.json.`.
 - `<mob>` is the internal name of the mob, e.g. `dodo` (see [Home](https://github.com/TeamFossilsArcheology/FossilsArcheologyRevival/wiki#basics)).
 - `<variant>` becomes the variant's ID. It must be unique for this mob. Use lowercase letters and `_` instead of spaces.
 
